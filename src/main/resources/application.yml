@@ -1,0 +1,71 @@
+spring:
+  application:
+    name: spring-batch-demo
+  datasource:
+    source:
+      jdbc-url: jdbc:postgresql://localhost:5432/customers_source?currentSchema=public
+      username: postgres
+      password: postgres
+      hikari:
+        maximum-pool-size: 10          # 8 Threads + 2 Overhead
+        minimum-idle: 2
+        connection-timeout: 30000
+        idle-timeout: 600000
+        max-lifetime: 1800000
+        keepalive-time: 60000
+        leak-detection-threshold: 60000
+        read-only: true
+        pool-name: source-pool
+    target:
+      jdbc-url: jdbc:postgresql://localhost:5432/customers_source?currentSchema=behavior_assessment
+      username: postgres
+      password: postgres
+      hikari:
+        maximum-pool-size: 20          # 16 Threads + 2-4 Overhead
+        minimum-idle: 2
+        connection-timeout: 30000
+        idle-timeout: 600000
+        max-lifetime: 1800000
+        keepalive-time: 60000
+        pool-name: target-pool
+    batch-metadata:
+      jdbc-url: jdbc:postgresql://localhost:5432/customers_source?currentSchema=batch_metadata
+      username: postgres
+      password: postgres
+      hikari:
+        maximum-pool-size: 5
+        minimum-idle: 1
+        connection-timeout: 30000
+        pool-name: batch-metadata-pool
+  batch:
+    job:
+      name: customerRatingJob
+    jdbc:
+      isolation-level-for-create: READ_COMMITTED
+      initialize-schema: always
+  flyway:
+    schemas: behavior_assessment         # Nur dieses Schema verwalten
+    baseline-on-migrate: true            # Erste Ausführung auf bestehendem Schema
+    baseline-version: 1                  # V1 = bereits angewendet (customer_rating existiert)
+    locations: classpath:db/migration
+  lifecycle:
+    timeout-per-shutdown-phase: 30s      # Laufende Chunks abschließen vor Shutdown
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true   # → /actuator/health/liveness + /actuator/health/readiness
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus,info
+  metrics:
+    tags:
+      application: rating-batch
+
+batch:
+  core-threads: 4     # Für 30M-Test: reduziert DB-Last, stabiler
+  grid-size: 16
+  chunk-size: 500
+  performance-log.path: performance-log.md   # Im Container: /mnt/logs/performance-log.md
