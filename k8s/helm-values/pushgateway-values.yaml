@@ -1,0 +1,8 @@
+serviceMonitor:
+  enabled: true
+  namespace: monitoring
+  additionalLabels:
+    release: kube-prometheus-stack
+
+persistentVolume:
+  enabled: false

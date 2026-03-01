@@ -256,3 +256,984 @@
 | partition-7 | 62.500 | 62.500 | 0 | 125 | 7 | 8929 |
 | partition-8 | 62.500 | 62.500 | 0 | 125 | 7 | 8929 |
 | partition-9 | 62.500 | 62.500 | 0 | 125 | 6 | 10417 |
+
+---
+
+## Run 2026-03-01 20:21:37
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:37 |
+| End          | 2026-03-01 20:21:37 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:37
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:37 |
+| End          | 2026-03-01 20:21:37 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:37
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:37 |
+| End          | 2026-03-01 20:21:37 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:37
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:37 |
+| End          | 2026-03-01 20:21:37 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:37
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:37 |
+| End          | 2026-03-01 20:21:37 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:37
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:37 |
+| End          | 2026-03-01 20:21:38 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:38
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:38 |
+| End          | 2026-03-01 20:21:38 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:38
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:38 |
+| End          | 2026-03-01 20:21:38 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:38
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:38 |
+| End          | 2026-03-01 20:21:38 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:21:38
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:21:38 |
+| End          | 2026-03-01 20:21:38 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:18
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:18 |
+| End          | 2026-03-01 20:28:19 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:19
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:19 |
+| End          | 2026-03-01 20:28:19 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:33
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:33 |
+| End          | 2026-03-01 20:28:33 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:33
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:33 |
+| End          | 2026-03-01 20:28:33 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:45
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:45 |
+| End          | 2026-03-01 20:28:45 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:45
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:45 |
+| End          | 2026-03-01 20:28:45 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:57
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:57 |
+| End          | 2026-03-01 20:28:57 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:28:57
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:28:57 |
+| End          | 2026-03-01 20:28:57 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:29:10
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:29:10 |
+| End          | 2026-03-01 20:29:10 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:29:10
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:29:10 |
+| End          | 2026-03-01 20:29:10 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:29:22
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:29:22 |
+| End          | 2026-03-01 20:29:22 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:29:22
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:29:22 |
+| End          | 2026-03-01 20:29:22 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:29:30
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:29:30 |
+| End          | 2026-03-01 20:29:30 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:29:31
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `FAILED` |
+| Start        | 2026-03-01 20:29:31 |
+| End          | 2026-03-01 20:29:31 |
+| Duration     | **0s** |
+| Total read   | 0 |
+| Total write  | 0 |
+| Total skip   | 0 |
+| Commits      | 0 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+
+---
+
+## Run 2026-03-01 20:30:47
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:47 |
+| End          | 2026-03-01 20:30:48 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:48
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:48 |
+| End          | 2026-03-01 20:30:48 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:48
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:48 |
+| End          | 2026-03-01 20:30:48 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:48
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:48 |
+| End          | 2026-03-01 20:30:48 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:48
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:48 |
+| End          | 2026-03-01 20:30:49 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:49
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:49 |
+| End          | 2026-03-01 20:30:49 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:49
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:49 |
+| End          | 2026-03-01 20:30:49 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:49
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:49 |
+| End          | 2026-03-01 20:30:49 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:49
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:49 |
+| End          | 2026-03-01 20:30:50 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:50
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:50 |
+| End          | 2026-03-01 20:30:50 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+---
+
+## Run 2026-03-01 20:30:50
+
+### Job summary
+
+| Field | Value |
+|---|---|
+| Status       | `COMPLETED` |
+| Start        | 2026-03-01 20:30:50 |
+| End          | 2026-03-01 20:30:50 |
+| Duration     | **0s** |
+| Total read   | 5 |
+| Total write  | 5 |
+| Total skip   | 0 |
+| Commits      | 5 |
+| Throughput   | **0 rec/s** |
+
+### Per-partition breakdown
+
+| Partition | Read | Write | Skip | Commits | Duration (s) | Rec/s |
+|---|---:|---:|---:|---:|---:|---:|
+| partition-0 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-1 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-13 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-2 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-3 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-4 | 1 | 1 | 0 | 1 | 1 | 1 |
+| partition-5 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-7 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-8 | 0 | 0 | 0 | 0 | 1 | 0 |
+| partition-9 | 0 | 0 | 0 | 0 | 1 | 0 |

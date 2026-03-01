@@ -69,6 +69,9 @@ These are breaking changes that are easy to get wrong:
 | `isolation-level-for-create` value | `READ_COMMITTED` — **not** `ISOLATION_READ_COMMITTED` |
 | `spring-boot-starter-data-jdbc` | **Not needed** — brings Spring Data JDBC repositories; `spring-boot-starter-jdbc` is sufficient for `JdbcTemplate` |
 | Job re-runs with same parameters | Spring Batch rejects restart if `JobInstance` with identical parameters is already `COMPLETED`; include `batch_run_date` as a `JobParameter` for daily re-runs |
+| Flyway with `flyway-core` only | **Spring Boot 4 broke this** — autoconfiguration moved to `spring-boot-starter-flyway`; adding only `flyway-core` means Flyway never runs (no logs, no errors, table simply doesn't exist) |
+| Testcontainers 2.0.x artifact IDs | Module names changed: `testcontainers-junit-jupiter`, `testcontainers-postgresql` (no longer `junit-jupiter`, `postgresql`); let Spring Boot BOM manage the version |
+| Actuator HTTP port 8080 | `spring-boot-starter-actuator` alone does NOT start an HTTP server. Add `spring-boot-starter-webflux` to open port 8080 (Netty) for Kubernetes liveness/readiness probes |
 
 ## Architecture
 

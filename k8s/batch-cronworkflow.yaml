@@ -1,0 +1,60 @@
+apiVersion: argoproj.io/v1alpha1
+kind: CronWorkflow
+metadata:
+  name: customer-rating-batch
+  namespace: batch
+spec:
+  schedule: "0 2 * * *"
+  timezone: "Europe/Berlin"
+  concurrencyPolicy: Forbid
+  suspend: false
+  workflowSpec:
+    serviceAccountName: batch-workflow-sa
+    ttlStrategy:
+      secondsAfterCompletion: 86400
+      secondsAfterFailure: 172800
+    retryStrategy:
+      limit: "3"
+      retryPolicy: "OnError"
+      backoff:
+        duration: "60s"
+        factor: "2"
+        maxDuration: "10m"
+    entrypoint: run-batch-job
+    templates:
+      - name: run-batch-job
+        container:
+          # Production: image from DockerHub (pushed by GitHub Actions on merge to main)
+          # Local k3d override: k3d image import rating-batch:0.0.1-SNAPSHOT --cluster rating-batch-cluster
+          #   then change to: image: rating-batch:0.0.1-SNAPSHOT  imagePullPolicy: Never
+          image: olexiy/rating-batch:latest
+          imagePullPolicy: Always
+          command: ["/cnb/process/web"]
+          activeDeadlineSeconds: 1800
+          envFrom:
+            - secretRef:
+                name: batch-db-secret
+            - configMapRef:
+                name: batch-config
+          env:
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          ports:
+            - containerPort: 8080
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 30
+            failureThreshold: 3
+            timeoutSeconds: 10
+          resources:
+            requests:
+              memory: 512Mi
+              cpu: 500m
+            limits:
+              memory: 1Gi
+              cpu: 2000m

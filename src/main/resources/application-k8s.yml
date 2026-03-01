@@ -1,0 +1,15 @@
+management:
+  prometheus:
+    metrics:
+      export:
+        pushgateway:
+          enabled: true
+          address: "prometheus-pushgateway.monitoring:9091"
+          job: rating-batch
+          grouping-key:
+            instance: "${POD_NAME:unknown}"
+          push-rate: 30s
+          shutdown-operation: POST   # POST on JVM shutdown = after job completes (Spring Boot 4 renamed PUSH→POST)
+
+batch:
+  performance-log.path: /dev/null   # no writable FS in pod

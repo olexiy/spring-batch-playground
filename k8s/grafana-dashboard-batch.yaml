@@ -1,0 +1,108 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-dashboard-rating-batch
+  namespace: monitoring
+  labels:
+    grafana_dashboard: "1"
+data:
+  rating-batch-dashboard.json: |
+    {
+      "title": "Rating Batch Job",
+      "uid": "rating-batch-job",
+      "schemaVersion": 36,
+      "version": 1,
+      "refresh": "30s",
+      "panels": [
+        {
+          "id": 1,
+          "title": "Throughput (rec/s)",
+          "type": "stat",
+          "gridPos": { "x": 0, "y": 0, "w": 4, "h": 4 },
+          "targets": [
+            {
+              "expr": "batch_throughput{application=\"rating-batch\"}",
+              "legendFormat": "rec/s"
+            }
+          ],
+          "options": { "reduceOptions": { "calcs": ["lastNotNull"] } }
+        },
+        {
+          "id": 2,
+          "title": "Job Duration (s)",
+          "type": "stat",
+          "gridPos": { "x": 4, "y": 0, "w": 4, "h": 4 },
+          "targets": [
+            {
+              "expr": "batch_last_job_duration_seconds{application=\"rating-batch\"}",
+              "legendFormat": "seconds"
+            }
+          ],
+          "options": { "reduceOptions": { "calcs": ["lastNotNull"] } }
+        },
+        {
+          "id": 3,
+          "title": "Skipped Records",
+          "type": "stat",
+          "gridPos": { "x": 8, "y": 0, "w": 4, "h": 4 },
+          "targets": [
+            {
+              "expr": "batch_skip_total{application=\"rating-batch\"}",
+              "legendFormat": "skipped"
+            }
+          ],
+          "options": { "reduceOptions": { "calcs": ["lastNotNull"] } }
+        },
+        {
+          "id": 4,
+          "title": "Last Push Time",
+          "type": "stat",
+          "gridPos": { "x": 12, "y": 0, "w": 4, "h": 4 },
+          "targets": [
+            {
+              "expr": "push_time_seconds{job=\"rating-batch\"} * 1000",
+              "legendFormat": "last push"
+            }
+          ],
+          "options": {
+            "reduceOptions": { "calcs": ["lastNotNull"] },
+            "text": {},
+            "colorMode": "value",
+            "graphMode": "none",
+            "justifyMode": "auto",
+            "orientation": "auto",
+            "unit": "dateTimeFromNow"
+          },
+          "fieldConfig": {
+            "defaults": { "unit": "dateTimeFromNow" }
+          }
+        },
+        {
+          "id": 5,
+          "title": "HikariCP Active Connections",
+          "type": "timeseries",
+          "gridPos": { "x": 0, "y": 4, "w": 12, "h": 8 },
+          "targets": [
+            {
+              "expr": "hikaricp_connections_active{application=\"rating-batch\"}",
+              "legendFormat": "{{pool}}"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "JVM Heap Used",
+          "type": "timeseries",
+          "gridPos": { "x": 12, "y": 4, "w": 12, "h": 8 },
+          "targets": [
+            {
+              "expr": "jvm_memory_used_bytes{area=\"heap\",application=\"rating-batch\"}",
+              "legendFormat": "{{id}}"
+            }
+          ],
+          "fieldConfig": {
+            "defaults": { "unit": "bytes" }
+          }
+        }
+      ]
+    }

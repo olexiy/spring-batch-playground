@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SpringbatchDemoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringbatchDemoApplication.class, args);
+		System.exit(SpringApplication.exit(SpringApplication.run(SpringbatchDemoApplication.class, args)));
 	}
 
 }

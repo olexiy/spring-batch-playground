@@ -8,7 +8,7 @@ spring:
       password: postgres
       hikari:
         maximum-pool-size: 10          # 8 Threads + 2 Overhead
-        minimum-idle: 2
+        minimum-idle: 0               # Release connections between runs
         connection-timeout: 30000
         idle-timeout: 600000
         max-lifetime: 1800000
@@ -22,7 +22,7 @@ spring:
       password: postgres
       hikari:
         maximum-pool-size: 20          # 16 Threads + 2-4 Overhead
-        minimum-idle: 2
+        minimum-idle: 0               # Release connections between runs
         connection-timeout: 30000
         idle-timeout: 600000
         max-lifetime: 1800000
@@ -34,7 +34,8 @@ spring:
       password: postgres
       hikari:
         maximum-pool-size: 5
-        minimum-idle: 1
+        minimum-idle: 0               # Release connections between runs
+        idle-timeout: 600000
         connection-timeout: 30000
         pool-name: batch-metadata-pool
   batch:
@@ -65,7 +66,7 @@ management:
       application: rating-batch
 
 batch:
-  core-threads: 4     # Für 30M-Test: reduziert DB-Last, stabiler
+  core-threads: 8     # Pools sized for 8 threads (source max=10, target max=20)
   grid-size: 16
   chunk-size: 500
   performance-log.path: performance-log.md   # Im Container: /mnt/logs/performance-log.md

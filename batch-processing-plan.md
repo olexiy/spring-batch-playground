@@ -21,22 +21,23 @@
 | `batch_error_log` Tabelle | ✅ Erledigt | 01.03.2026 | `V2__create_batch_error_log.sql` via Flyway, inkl. 2 Indizes |
 | Fehlerprotokoll (SkipListener) | ✅ Erledigt | 01.03.2026 | `ErrorProtocolListener` + `.faultTolerant()` + retry/skip konfiguriert |
 | Performance-Test (30M+) | ✅ Erledigt | 01.03.2026 | 30M Records in 3m44s = ~134.000 rec/s (4 Threads, 16 Partitionen) |
-| k3s CronJob Deployment | ⬜ Offen | | CronJob YAML (`0 2 * * *`, `backoffLimit: 3`), ConfigMap, Resource-Limits (lokal k3s, Ziel: OpenShift) |
-| Monitoring: Prometheus + Grafana | ⬜ Offen | | Prometheus scrapet `/actuator/prometheus`; Grafana-Dashboard: Durchsatz, Dauer, Skip-Rate, Pool-Metriken |
-| 50M Performance-Test | ⬜ Offen | | Ziel: 50M+ Records, Baseline messen, ggf. Thread-Tuning (4 vs 8 core-threads) |
+| Argo CronWorkflow Deployment | ✅ Erledigt | 01.03.2026 | k3d-Cluster, Argo Workflows (ns=argo), CronWorkflow (`0 2 * * *`), ConfigMap, Secret, RBAC, livenessProbe |
+| Monitoring: Prometheus + Grafana | ✅ Erledigt | 01.03.2026 | kube-prometheus-stack + Pushgateway (ns=monitoring), Grafana-Dashboard (Durchsatz, Dauer, Skip-Rate, Pool-Metriken) |
 
 ### Nächster Schritt
 
-**k3s CronJob Deployment** (lokal, analog zu OpenShift):
+**Argo CronWorkflow Deployment**:
 
-1. **`Dockerfile`** anpassen: JVM-Flags (`-XX:MaxRAMPercentage=75 -XX:+UseG1GC`), non-root User
-2. **`cronjob.yaml`**: `schedule: "0 2 * * *"`, `backoffLimit: 3`, `restartPolicy: OnFailure`
-3. **`configmap.yaml`**: externalisierte `batch.*`-Properties (core-threads, grid-size, chunk-size)
-4. **Resource-Limits**: `requests/limits` für CPU und Memory basierend auf 30M-Baseline
+1. **Argo Workflows** in k3s installieren (Helm: `argo/argo-workflows`)
+2. **Image** bauen und in Registry pushen (ghcr.io oder lokal via k3s containerd)
+3. **Secret** für DB-Credentials (Kubernetes Secret → env-Variablen)
+4. **ConfigMap** für externalisierte `batch.*`-Properties
+5. **`cronworkflow.yaml`**: `schedule: "0 2 * * *"`, `concurrencyPolicy: Forbid`, `suspend: false`
+6. Resource-Limits basierend auf 24M-Baseline (~3min mit 4 Threads)
 
-**Monitoring: Prometheus + Grafana** (nächster Block):
+**Monitoring: Prometheus + Grafana**:
 
-1. **Prometheus** in k3s deployen (oder lokal via Docker Compose), `scrape_config` für `/actuator/prometheus`
+1. **Prometheus** in k3s deployen, `scrape_config` für `/actuator/prometheus`
 2. **Grafana** deployen, Prometheus als Datasource
 3. **Dashboard-Panels**:
    - Durchsatz (`batch_throughput`) — Gauge/Graph
@@ -44,9 +45,6 @@
    - Skip-Rate (`batch_skip_total`) — Counter/Graph
    - HikariCP-Pool: `hikaricp_connections_active`, `hikaricp_connections_pending` — pro Pool
    - Spring Batch Job-Status (`spring_batch_job_*`) — aus Micrometer-Autokonfiguration
-4. **Alerts** (optional): Schwellenwerte für Durchsatz < X rec/s oder Skip > Y
-
-**50M-Test**: nach Deployment + Monitoring — Daten generieren, messen, ggf. core-threads auf 8 setzen
 
 ---
 

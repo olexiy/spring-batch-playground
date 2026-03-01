@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: batch-config
+  namespace: batch
+data:
+  SPRING_PROFILES_ACTIVE: "k8s"
+  BATCH_CORE_THREADS: "8"
+  BATCH_GRID_SIZE: "16"
+  BATCH_CHUNK_SIZE: "500"
